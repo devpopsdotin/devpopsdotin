@@ -1,29 +1,22 @@
-# 💫 About Me:
-I'm a DevOps Engineer deeply embedded in the Web3 ecosystem, balancing a strong passion for automation and seamless software delivery with a knack for development. Originally a Python enthusiast, I've recently embraced TypeScript as part of my continuous journey of learning and improving. I excel at leveraging tools that streamline workflows and am always eager to help others discover efficient solutions.<br>My work centers on optimizing software development and IT operations, focusing on automation, cloud technologies, and continuous integration to achieve reliability and efficiency. I'm particularly passionate about ensuring high standards of security and compliance, especially within the financial sector. I also have a strong inclination towards development, enjoying the challenges of both infrastructure and software creation.<br>I'm always open to exploring new technologies and collaborating with others in the ever-evolving world of DevOps and Web3.
+<img src="header.svg" width="100%" alt="DevPops pixel desk: Bucharest window, CI/CD pipeline going green, DevOps stack on the shelf">
 
+# Hi, I'm Pops 👋
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sergiupopa89) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/devpops_) 
+DevOps & platform engineer behind **[devpops.in](https://devpops.in/?utm_source=github&utm_medium=organic)**. I help founders and small teams without a DevOps person ship web apps along with the pipelines, cloud and Kubernetes they run on.
 
-# 💻 Tech Stack:
-![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![Ruby](https://img.shields.io/badge/ruby-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![YAML](https://img.shields.io/badge/yaml-%23ffffff.svg?style=for-the-badge&logo=yaml&logoColor=151515) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=devpopsdotin&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=devpopsdotin&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=devpopsdotin&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+[Website](https://devpops.in/?utm_source=github&utm_medium=organic) · [LinkedIn](https://linkedin.com/in/sergiupopa89) · [X](https://x.com/devpops_)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=devpopsdotin&theme=dracula&no-frame=false&no-bg=true&margin-w=4)
+**Now:** building devpops.in and making short Argo CD and Kubernetes explainers.
 
----
-[![](https://visitcount.itsvg.in/api?id=devpopsdotin&icon=0&color=0)](https://visitcount.itsvg.in)
+## In numbers
+| 6+ years | 350+ projects | 1 Azure DevOps org |
+| :---: | :---: | :---: |
+| in DevOps | in the ADO org I run | admin, L3 support & pipelines |
 
-  ## 💰 You can help me by Donating
-  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/buymeacoffee.com/devpopsdotin) 
+**Stack:** Azure · Azure DevOps · Kubernetes · Helm · Argo CD · Docker · Terraform · Bash · Python · n8n · Power Automate
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-<!---
-devpopsdotin/devpopsdotin is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+## Proof
+**[k9s-deck](https://github.com/devpopsdotin/k9s-deck)**: a Go plugin for K9s that turns the Deployment view into a live dashboard linking Deployments, Pods, Helm releases, Secrets and ConfigMaps. It uses native client-go (5 to 10 times faster than shelling out to kubectl), has restart, scale and Helm rollback shortcuts, and CI with race-enabled tests and automatic releases.
+
+## Work with me
+Remote B2B, 10 to 30 hours a week: pipelines, Kubernetes, Azure and automation. Start at [devpops.in](https://devpops.in/?utm_source=github&utm_medium=organic).
