@@ -9,9 +9,9 @@ DevOps & platform engineer behind **[devpops.in](https://devpops.in/?utm_source=
 **Now:** building devpops.in and making short Argo CD and Kubernetes explainers.
 
 ## In numbers
-| 6+ years | 350+ projects | 1 Azure DevOps org |
+| 6+ years | 350+ projects | 2 Azure DevOps orgs |
 | :---: | :---: | :---: |
-| in DevOps | in the ADO org I run | admin, L3 support & pipelines |
+| in DevOps | in the largest ADO org I run | across two companies: admin, L3 support & pipelines |
 
 **Stack:** Azure · Azure DevOps · Kubernetes · Helm · Argo CD · Docker · Terraform · Bash · Python · n8n · Power Automate
 
